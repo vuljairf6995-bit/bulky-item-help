@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" role="img" aria-label="Bulky Item Help">
+  <title>Bulky Item Help</title>
+
+  <!-- Rounded square background (WhatsApp / social profile safe area) -->
+  <rect width="500" height="500" rx="60" fill="#1B2B5E"/>
+
+  <!-- Icon scaled up, centred on (250,250) -->
+  <!-- Original icon visual centre: (44,43). Scale: ~3.5× -->
+  <g transform="translate(250,250) scale(3.5) translate(-44,-43)">
+
+    <!-- House: white -->
+    <path fill="#FFFFFF" d="M44,8 L82,38 L72,38 L72,78 L16,78 L16,38 L6,38 Z"/>
+
+    <!-- Box: green -->
+    <rect x="23" y="52" width="42" height="22" rx="2" fill="#2E8B57"/>
+    <!-- Subtle lid crease -->
+    <line x1="23" y1="62" x2="65" y2="62" stroke="#FFFFFF" stroke-width="1.5" stroke-opacity="0.25"/>
+
+    <!-- Arrow: navy, shows against white house -->
+    <polygon points="44,40 35,49 53,49" fill="#1B2B5E"/>
+    <rect x="40" y="49" width="8" height="5" rx="1" fill="#1B2B5E"/>
+
+  </g>
+
+  <!-- Wordmark below icon -->
+  <text x="250" y="418"
+        font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif"
+        font-size="36" font-weight="700" text-anchor="middle"
+        fill="#FFFFFF" letter-spacing="2">BULKY ITEM</text>
+
+  <text x="250" y="460"
+        font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif"
+        font-size="36" font-weight="700" text-anchor="middle"
+        fill="#2E8B57" letter-spacing="2">HELP</text>
+
+</svg>

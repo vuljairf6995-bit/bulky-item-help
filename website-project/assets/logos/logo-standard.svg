@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 370 90" role="img" aria-label="Bulky Item Help">
+  <title>Bulky Item Help</title>
+
+  <!-- ── ICON (88×88, nudged 2px right, 1px down) ── -->
+  <g transform="translate(2,1)">
+
+    <!-- House silhouette: bold navy fill, peaked roof with eave step -->
+    <path fill="#1B2B5E" d="M44,8 L82,38 L72,38 L72,78 L16,78 L16,38 L6,38 Z"/>
+
+    <!-- Box / parcel: white, inside lower house -->
+    <rect x="23" y="52" width="42" height="22" rx="2" fill="#FFFFFF"/>
+    <!-- Subtle lid crease -->
+    <line x1="23" y1="62" x2="65" y2="62" stroke="#1B2B5E" stroke-width="1.5" stroke-opacity="0.18"/>
+
+    <!-- Upward collection arrow: green, sits above box, connects to it -->
+    <polygon points="44,40 35,49 53,49" fill="#2E8B57"/>
+    <rect x="40" y="49" width="8" height="5" rx="1" fill="#2E8B57"/>
+
+  </g>
+
+  <!-- ── TEXT ── -->
+  <text x="104" y="38"
+        font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif"
+        font-size="22" font-weight="700"
+        fill="#1B2B5E" letter-spacing="1.5">BULKY ITEM</text>
+
+  <text x="104" y="72"
+        font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif"
+        font-size="22" font-weight="700"
+        fill="#2E8B57" letter-spacing="1.5">HELP</text>
+
+</svg>

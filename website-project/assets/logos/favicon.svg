@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Bulky Item Help">
+  <title>BIH</title>
+
+  <!-- Rounded square background -->
+  <rect width="32" height="32" rx="6" fill="#1B2B5E"/>
+
+  <!-- House: white, scaled to fit 32×32 -->
+  <path fill="#FFFFFF" d="M16,3 L29,13 L26,13 L26,28 L6,28 L6,13 L3,13 Z"/>
+
+  <!-- Box: green -->
+  <rect x="9" y="19" width="14" height="8" rx="1" fill="#2E8B57"/>
+
+  <!-- Upward arrow: navy, visible against white house -->
+  <polygon points="16,14 11,19 21,19" fill="#1B2B5E"/>
+
+</svg>
